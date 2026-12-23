@@ -1,1 +1,14 @@
-
+{
+  "name": "pccoer-campus-security-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PCCOE&R Campus Security Command Center (Vercel API + standalone Node server)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
